@@ -1,23 +1,28 @@
-# LuauLearn
-This is where she makes a mod.
+<p align="center">
+    <img src="https://github.com/DANZGAME-GD/NovaUI/blob/main/Danz_asset/nova_logo-uhd.png" alt="Nova Ui Logo" width="180" height="180">
+</p>
 
-<img src="logo.png" width="150" alt="the mod's logo" />
+<h3 align="center"><b>Nova UI</b> is a name derived from the word innovation, which means developing ideas in a field</h3>
 
-*Update logo.png to change your mod's icon (please)*
+## What is Nova UI?
+<b>Nova Ui</b> is a <a href="https://store.steampowered.com/app/322170/Geometry_Dash/">Geometry Dash</a> texture pack that can change the appearance of the menu to make it more attractive, <b>Nova Ui</b> uses a <a href="https://store.steampowered.com/app/322170/Geometry_Dash/">Geometry Dash</a> launcher called <a href="https://geode-sdk.org/">Geode</a>
 
-## Getting started
-We recommend heading over to [the getting started section on our docs](https://docs.geode-sdk.org/getting-started/) for useful info on what to do next.
+## Must Download Mods
+* [Node IDs](https://geode-sdk.org/mods/geode.node-ids)
+* [Pages Api](https://geode-sdk.org/mods/raydeeux.pages_api)
+* [ImagePlus](https://geode-sdk.org/mods/prevter.imageplus)
+* [Menu Shader](https://geode-sdk.org/mods/cgytrus.menu-shaders)
+* [Texture Loader](https://geode-sdk.org/mods/geode.texture-loader)
+* [Happy Texture :3](https://geode-sdk.org/mods/alphalaneous.happy_textures)
+* [Alpha's Geode Utils](https://geode-sdk.org/mods/alphalaneous.alphas_geode_utils)
+* [Animate This Sprite!](https://geode-sdk.org/mods/user95401.animate-this-sprite)
 
-## Build instructions
-For more info, see [our docs](https://docs.geode-sdk.org/getting-started/create-mod#build)
-```sh
-# Assuming you have the Geode CLI set up already
-geode build
-```
+If you have any other questions or need help, be sure to join my [Discord Server!](https://discord.gg/WJgFhSpTz5)
 
-# Resources
-* [Geode SDK Documentation](https://docs.geode-sdk.org/)
-* [Geode SDK Source Code](https://github.com/geode-sdk/geode/)
-* [Geode CLI](https://github.com/geode-sdk/cli)
-* [Bindings](https://github.com/geode-sdk/bindings/)
-* [Dev Tools](https://github.com/geode-sdk/DevTools)
+## Credits Asset
+* Shaders > [Mellow Voronoi](https://www.shadertoy.com/view/wlXcDS)
+* Background > [Slr - Graphite Background](https://www.youtube.com/watch?v=ag13IgTauU8)
+* Background Player > [The Deli Background](https://www.youtube.com/watch?v=SU0CCJbHYYk&list=PLBP4wY8Toya-QvSwVIRpALhO_qiYqE0fh)
+* Editor Asset > [Alkatreize](https://www.youtube.com/channel/UCKGhzag0So06pzIqwAeTP-Q)
+* Logo > [Nycelol](https://gdbrowser.com/u/nycelol)
+* Website [Flessan](https://github.com/flessan)
