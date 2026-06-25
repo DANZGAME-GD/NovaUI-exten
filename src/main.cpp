@@ -14,7 +14,7 @@ struct PackInfo {
 };
 
 PackInfo getPackInfoFromZip(const std::filesystem::path& zipPath) {
-    geode::log::info("Checking ZIP file at: {}", zipPath.string());
+    geode::log::info("Checking ZIP file at: {}", geode::utils::string::pathToString(zipPath));
     
     if (!std::filesystem::exists(zipPath)) {
         geode::log::warn("ZIP file not found!");
