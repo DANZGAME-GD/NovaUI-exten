@@ -55,11 +55,3 @@ jobs:
         with:
           name: Build Output
           path: ${{ steps.build.outputs.build-output }}
-
-      - name: Create Release and Upload Mod
-        uses: softprops/action-gh-release@v2
-        if: startsWith(github.ref, 'refs/tags/')
-        with:
-          files: ${{ steps.build.outputs.build-output }}/*.geode
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
