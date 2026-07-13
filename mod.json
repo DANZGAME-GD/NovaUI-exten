@@ -8,7 +8,7 @@
 	},
 	"id": "danzgame.nova_ui-exten",
 	"name": "Nova Ui: Extension",
-	"version": "v1.0.0",
+	"version": "v1.0.1",
 	"developer": "DANZGAME",
 	"description": "NOVA UI is a name derived from the word innovation, which means developing ideas in a field.",
 	"dependencies": {

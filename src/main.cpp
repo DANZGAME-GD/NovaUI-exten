@@ -39,7 +39,6 @@ PackInfo getPackInfoFromZip(const std::filesystem::path& zipPath) {
     
     geode::log::info("Successfully read contents of pack.json:\n{}", jsonStr);
 
-    try {
         auto parseRes = matjson::parse(jsonStr);
         if (!parseRes) {
             geode::log::error("Failed to parse text into JSON!");
@@ -60,9 +59,6 @@ PackInfo getPackInfoFromZip(const std::filesystem::path& zipPath) {
         geode::log::info("Extraction Successful -> ID: '{}' | Version: '{}'", packId, packVer);
         return {packId, packVer};
         
-    } catch (const std::exception& e) {
-        geode::log::error("A fatal error occurred while reading JSON: {}", e.what());
-    }
     return {"", ""};
 }
 
@@ -133,25 +129,18 @@ class $modify(MyMenuLayer, MenuLayer) {
             std::string type = mod->getSavedValue<std::string>("novaui_type");
             if (type.empty()) type = "Stable";
             std::string targetFileName = (type == "Extension") ? "NovaUi_Extension.zip" : "NovaUi.zip";
-            auto finalZip = packsDir / targetFileName;
+            auto finalZip = packsDir / "NovaUi_Extension.zip";
 
-            try {
                 std::filesystem::remove(packsDir / "NovaUi.zip");
                 std::filesystem::remove(packsDir / "NovaUi_Extension.zip");
-
                 std::filesystem::copy(downloadedZip, finalZip, std::filesystem::copy_options::overwrite_existing);
                 std::filesystem::remove(downloadedZip);
-                
+            
                 FLAlertLayer::create(
                     "NovaUI Installer",
                     "Nova UI: Extension successfully installed!\nPlease restart the game and activate it in the Texture Loader.",
                     "OK"
                 )->show();
-                
-            } catch (const std::exception& e) {
-                geode::log::error("Failed to move texture pack: {}", e.what());
-                FLAlertLayer::create("Move Error", std::string("Failed to move file:\n") + e.what(), "OK")->show();
-            }
         }
     }
 };
